@@ -1,0 +1,234 @@
+/* RESET */
+
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* BODY */
+
+body{
+
+    font-family: Arial, Helvetica, sans-serif;
+
+    background:
+    linear-gradient(rgba(0,0,0,0.4),
+    rgba(0,0,0,0.4)),
+    url("img/fondo.jpg");
+
+    background-size: cover;
+    background-position: center;
+    background-attachment: fixed;
+
+    min-height: 100vh;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    padding: 30px;
+}
+
+/* CONTENEDOR */
+
+.contenedor{
+
+    width: 450px;
+
+    background: white;
+
+    border-radius: 25px;
+
+    padding: 35px;
+
+    box-shadow: 0 10px 25px rgba(0,0,0,0.3);
+
+    animation: aparecer 1s ease;
+}
+
+/* ANIMACIÓN */
+
+@keyframes aparecer{
+
+    from{
+        opacity: 0;
+        transform: translateY(-20px);
+    }
+
+    to{
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+/* TITULO */
+
+.titulo{
+
+    text-align: center;
+    margin-bottom: 25px;
+}
+
+.titulo i{
+
+    font-size: 60px;
+    color: #0077b6;
+    margin-bottom: 15px;
+}
+
+.titulo h1{
+
+    color: #023e8a;
+    margin-bottom: 10px;
+}
+
+.titulo p{
+
+    color: gray;
+}
+
+/* INPUTS */
+
+.grupo{
+
+    margin-bottom: 18px;
+}
+
+.grupo label{
+
+    display: block;
+    margin-bottom: 8px;
+
+    color: #023e8a;
+    font-weight: bold;
+}
+
+.grupo input{
+
+    width: 100%;
+
+    padding: 14px;
+
+    border-radius: 12px;
+
+    border: 2px solid #90e0ef;
+
+    font-size: 16px;
+
+    outline: none;
+}
+
+.grupo input:focus{
+
+    border-color: #0077b6;
+}
+
+/* BOTÓN */
+
+button{
+
+    width: 100%;
+
+    padding: 15px;
+
+    border: none;
+
+    border-radius: 15px;
+
+    background: #0077b6;
+
+    color: white;
+
+    font-size: 18px;
+
+    font-weight: bold;
+
+    cursor: pointer;
+
+    transition: 0.4s;
+}
+
+button:hover{
+
+    background: #023e8a;
+
+    transform: scale(1.03);
+}
+
+/* RESULTADO */
+
+.resultado{
+
+    margin-top: 25px;
+
+    padding: 20px;
+
+    border-radius: 15px;
+
+    background: #f1faff;
+
+    text-align: center;
+
+    display: none;
+}
+
+.resultado h2{
+
+    color: #023e8a;
+
+    margin-bottom: 15px;
+}
+
+.resultado p{
+
+    margin: 10px 0;
+
+    font-size: 18px;
+}
+
+/* ESTADO */
+
+.estado{
+
+    font-size: 24px;
+
+    font-weight: bold;
+}
+
+/* COLORES */
+
+.excelente{
+
+    color: green;
+}
+
+.bueno{
+
+    color: #0077b6;
+}
+
+.regular{
+
+    color: orange;
+}
+
+.malo{
+
+    color: red;
+}
+
+/* RESPONSIVE */
+
+@media(max-width:500px){
+
+    .contenedor{
+
+        width: 100%;
+    }
+
+    .titulo h1{
+
+        font-size: 25px;
+    }
+}
